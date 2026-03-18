@@ -24,6 +24,11 @@ O sistema permite:
 * Interface simples utilizando Tailwind CSS
 * Persistência de dados utilizando MySQL
 
+<img width="1365" height="653" alt="pág-inicial" src="https://github.com/user-attachments/assets/5e5ca57d-4aad-4af9-8dd5-145635de6495" />
+<img width="1365" height="656" alt="pág-cadastro" src="https://github.com/user-attachments/assets/4a068a9e-777f-4084-b2a9-75662f4cc658" />
+<img width="1365" height="654" alt="pág-editar" src="https://github.com/user-attachments/assets/d96217f0-fe00-423d-8509-5a1b24dfa42e" />
+<img width="1365" height="652" alt="pág-detalhes" src="https://github.com/user-attachments/assets/087aef2b-b448-4843-9b07-4328872a3406" />
+
 ## Banco de Dados:
 
 O banco de dados é gerenciado através do **Laravel Migrations**, permitindo criar e atualizar tabelas utilizando comandos Artisan.
