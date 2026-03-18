@@ -1,59 +1,146 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Sistema CRUD de Usuários - Laravel
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplicação web desenvolvida em **Laravel** para gerenciamento de usuários utilizando operações **CRUD (Create, Read, Update e Delete)**.
 
-## About Laravel
+O projeto foi desenvolvido como prática de desenvolvimento **Full Stack**, utilizando **Laravel no back-end**, **MySQL como banco de dados** e **TailwindCSS no front-end**.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Tecnologias utilizadas:
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+* PHP
+* Laravel
+* MySQL
+* Tailwind CSS
+* Vite
+* XAMPP
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Funcionalidades:
 
-## Learning Laravel
+O sistema permite:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+* Criar novos usuários
+* Listar usuários cadastrados
+* Editar informações de usuários
+* Excluir usuários
+* Interface simples utilizando Tailwind CSS
+* Persistência de dados utilizando MySQL
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Banco de Dados:
 
-## Laravel Sponsors
+O banco de dados é gerenciado através do **Laravel Migrations**, permitindo criar e atualizar tabelas utilizando comandos Artisan.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Tabela principal:
 
-### Premium Partners
+* `users`
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Campos utilizados:
 
-## Contributing
+* id
+* name
+* email
+* created_at
+* updated_at
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## ⚙️ Como executar o projeto:
 
-## Code of Conduct
+### 1️⃣ Clonar o repositório
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```bash
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+```
 
-## Security Vulnerabilities
+### 2️⃣ Entrar na pasta do projeto
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+cd nome-do-repositorio
+```
 
-## License
+### 3️⃣ Instalar dependências do PHP
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+composer install
+```
+
+### 4️⃣ Instalar dependências do Node
+
+```bash
+npm install
+```
+
+### 5️⃣ Configurar o arquivo .env
+
+Copie o arquivo de exemplo:
+
+```bash
+cp .env.example .env
+```
+
+Configure as informações do banco de dados:
+
+```
+DB_DATABASE=nome_do_banco
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 6️⃣ Gerar a chave da aplicação
+
+```bash
+php artisan key:generate
+```
+
+### 7️⃣ Executar as migrations
+
+```bash
+php artisan migrate
+```
+
+### 8️⃣ Rodar o servidor
+
+```bash
+php artisan serve
+```
+
+### 9️⃣ Rodar o Vite
+
+```bash
+npm run dev
+```
+
+A aplicação estará disponível em:
+
+```
+http://127.0.0.1:8000
+```
+
+## Estrutura do projeto:
+
+Principais partes utilizadas:
+
+```
+app/
+ └── Http/Controllers
+      └── UserController.php
+
+resources/views
+ └── users
+      ├── index.blade.php
+      ├── create.blade.php
+      └── edit.blade.php
+
+database/migrations
+ └── create_users_table.php
+
+routes
+ └── web.php
+```
+
+## Objetivo do projeto:
+
+Este projeto foi desenvolvido com o objetivo de praticar:
+
+* Estrutura MVC do Laravel
+* Criação de CRUD completo
+* Uso de migrations
+* Integração com banco de dados MySQL
+* Desenvolvimento de interfaces com Tailwind CSS
+
